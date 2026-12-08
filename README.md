@@ -13,7 +13,7 @@ behaviour raises alerts in real time.
 ![FastAPI](https://img.shields.io/badge/backend-FastAPI-009688)
 ![React](https://img.shields.io/badge/frontend-React_%2B_Vite-61DAFB)
 ![Tests](https://img.shields.io/badge/tests-318-2ea44f)
-![Status](https://img.shields.io/badge/milestones_1--3-complete-2ea44f)
+![Status](https://img.shields.io/badge/milestones_1--4-complete-2ea44f)
 
 ---
 
@@ -152,7 +152,7 @@ postman/     API test collections
 | 1 | Design, setup, authentication, RBAC, MFA, secure upload, file dashboard | ✅ Complete |
 | 2 | AES-256 encryption, cloud storage, secure sharing, key management, dashboards, HTTPS | ✅ Complete |
 | 3 | Activity monitoring, audit logs, notifications, alerts, reports, analytics, threat detection | ✅ Complete |
-| 4 | Security testing, cloud deployment, final documentation, demo | 🔄 Deployed, documented, security-tested and measured; final demo next |
+| 4 | Security testing, cloud deployment, final documentation, demo | ✅ Complete – deployed live, documented, security-tested, performance-measured, final demo recorded |
 
 > **Security note:** never commit `.env` files or secrets – `.env.example` lists every setting
 > with placeholder values.

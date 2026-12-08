@@ -4,7 +4,7 @@ This document maps every item of the project brief (*TrustShare: Secure File-Sha
 where it is implemented and how it is verified. It also lists, honestly, what was done differently
 and what is out of scope.
 
-**Legend:** ✅ implemented · 🔄 in progress (Milestone 4) · ➖ done differently (reason given) ·
+**Legend:** ✅ implemented · ➖ done differently (reason given) ·
 ⛔ out of scope (future work)
 
 Paths are relative to the repository root. Backend tests are in `backend/tests/`; API checks are
@@ -171,7 +171,7 @@ Admins see file IDs, types and sizes only – never file names or contents.
 | **1** – Initialization, design, core setup | Objectives, architecture, database schema, wireframes, frontend + backend setup, PostgreSQL / MongoDB / Redis, authentication + RBAC, secure upload, file dashboard | ✅ (tag `v0.1-milestone1`) |
 | **2** – Encryption & secure sharing | AES-256 encryption, cloud storage, encrypted retrieval, sharing, access control, link expiration, key management, secure decryption | ✅ (tag `v0.2-milestone2`) |
 | **3** – Monitoring, notifications & analytics | Activity monitoring, audit logging, notifications and alerts, reports, storage analytics, suspicious-activity detection | ✅ |
-| **4** – Testing, deployment & documentation | Security testing, UI responsiveness, Docker + cloud deployment, production infrastructure, final documentation, final demo | 🔄 documentation ✅ · deployment ✅ · [security testing](security-testing.md) ✅ · [performance & responsiveness](performance.md) ✅ · final demo next |
+| **4** – Testing, deployment & documentation | Security testing, UI responsiveness, Docker + cloud deployment, production infrastructure, final documentation, final demo | ✅ documentation ✅ · deployment ✅ · [security testing](security-testing.md) ✅ · [performance & responsiveness](performance.md) ✅ · final demo ✅ |
 
 ## 5. Tools & tech stack
 
